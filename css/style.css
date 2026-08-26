@@ -1,0 +1,3893 @@
+
+/* =========================================================
+   PAGE: dashboard.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+body[data-page="dashboard"]{
+    font-family: Segoe UI, sans-serif;
+    margin: 0;
+    background: #f5f6fa;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+body[data-page="dashboard"] .sidebar{
+    width: 240px;
+    height: 100vh;
+    background: #0f172a;
+    color: #fff;
+    position: fixed;
+}
+
+body[data-page="dashboard"] .logo{
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+body[data-page="dashboard"] .menu a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+body[data-page="dashboard"] .menu a:hover,
+body[data-page="dashboard"] .active{
+    background: #dc2626;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+body[data-page="dashboard"] .main{
+    margin-left: 240px;
+    padding: 30px;
+}
+
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+body[data-page="dashboard"] .page-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+body[data-page="dashboard"] .page-header h1{
+    margin: 0;
+}
+
+
+/* =========================
+   SYSTEM GUIDE BUTTON
+========================= */
+
+body[data-page="dashboard"] .guide-btn{
+    background: #ffffff;
+    color: #dc2626;
+    border: 1px solid #dc2626;
+    padding: 9px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+body[data-page="dashboard"] .guide-btn:hover{
+    background: #dc2626;
+    color: #ffffff;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+body[data-page="dashboard"] .cards{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+body[data-page="dashboard"] .card{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+body[data-page="dashboard"] .card h3{
+    margin: 0;
+    color: #666;
+}
+
+body[data-page="dashboard"] .card .num{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+
+/* =========================
+   TODAY'S TASK
+========================= */
+
+body[data-page="dashboard"] .today-task{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+body[data-page="dashboard"] .today-task-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+body[data-page="dashboard"] .today-task-header h2{
+    margin: 0;
+}
+
+body[data-page="dashboard"] .task-count{
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+body[data-page="dashboard"] .table-wrap{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+body[data-page="dashboard"] table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+body[data-page="dashboard"] th,
+body[data-page="dashboard"] td{
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+body[data-page="dashboard"] th{
+    white-space: nowrap;
+}
+
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+body[data-page="dashboard"] .badge{
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+body[data-page="dashboard"] .new{
+    background: #FFCBCB;
+    color: #FF0000;
+}
+
+body[data-page="dashboard"] .req{
+    background: #fef3c7;
+    color: #92400e;
+}
+
+body[data-page="dashboard"] .sub{
+    background: #dcfce7;
+    color: #166534;
+}
+
+body[data-page="dashboard"] .done{
+    background: #e5e7eb;
+    color: #374151;
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+body[data-page="dashboard"] .table-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+body[data-page="dashboard"] .table-header h2{
+    margin: 0;
+}
+
+
+/* =========================
+   FILTER GROUP
+========================= */
+
+body[data-page="dashboard"] .filter-group{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+
+/* =========================
+   SEARCH FIELD DROPDOWN
+========================= */
+
+body[data-page="dashboard"] .search-field{
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    background: #fff;
+
+    font-size: 12px;
+
+    cursor: pointer;
+    outline: none;
+}
+
+body[data-page="dashboard"] .search-field:focus{
+    border-color: #2563eb;
+}
+
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+body[data-page="dashboard"] .search-input{
+    width: 250px;
+
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    font-size: 12px;
+
+    outline: none;
+}
+
+body[data-page="dashboard"] .search-input:focus{
+    border-color: #2563eb;
+}
+
+
+/* =========================
+   CLEAR FILTER BUTTON
+========================= */
+
+body[data-page="dashboard"] .clear-btn{
+    padding: 9px 16px;
+
+    border: 1px solid #dc2626;
+    border-radius: 6px;
+
+    background: #ffffff;
+
+    color: #dc2626;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+body[data-page="dashboard"] .clear-btn:hover{
+    background: #dc2626;
+    color: #ffffff;
+}
+
+
+/* =========================
+   SORTABLE HEADER
+========================= */
+
+body[data-page="dashboard"] .sortable{
+    cursor: pointer;
+    user-select: none;
+}
+
+body[data-page="dashboard"] .sortable:hover{
+    background: #f3f4f6;
+}
+
+
+/* =========================
+   SORT ICON
+========================= */
+
+body[data-page="dashboard"] .sort-icon{
+    font-size: 12px;
+    margin-left: 5px;
+    color: #9ca3af;
+}
+
+
+/* Active sort */
+
+body[data-page="dashboard"] .sort-active{
+    color: #dc2626;
+    font-weight: bold;
+}
+
+
+/* =========================
+   CUSTOMER LINK
+========================= */
+
+body[data-page="dashboard"] td a{
+    color: #2563eb;
+    text-decoration: none;
+}
+
+body[data-page="dashboard"] td a:hover{
+    text-decoration: underline;
+}
+
+
+
+/* =========================================================
+   PAGE: new.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+/* =========================
+   BODY
+========================= */
+
+body[data-page="new"]{
+    font-family: Segoe UI, sans-serif;
+    margin: 0;
+    background: #f5f6fa;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+body[data-page="new"] .sidebar{
+    width: 240px;
+    height: 100vh;
+    background: #0f172a;
+    color: #fff;
+    position: fixed;
+}
+
+body[data-page="new"] .logo{
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+body[data-page="new"] .menu a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+body[data-page="new"] .menu a:hover,
+body[data-page="new"] .active{
+    background: #dc2626;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+body[data-page="new"] .main{
+    margin-left: 240px;
+    padding: 30px;
+}
+
+
+/* =========================
+   PAGE TITLE
+========================= */
+
+body[data-page="new"] .page-title{
+    margin-bottom: 20px;
+}
+
+body[data-page="new"] .page-title h2{
+    margin: 0;
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+body[data-page="new"] .table-header{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px 10px 0 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+}
+
+body[data-page="new"] .table-header h3{
+    margin: 0;
+}
+
+
+/* =========================
+   FILTER GROUP
+========================= */
+
+body[data-page="new"] .filter-group{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* =========================
+   SEARCH FIELD DROPDOWN
+========================= */
+
+body[data-page="new"] .search-field{
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    background: #fff;
+
+    font-size: 10px;
+
+    cursor: pointer;
+
+    min-width: 160px;
+}
+
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+body[data-page="new"] .search-input{
+    width: 250px;
+
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    font-size: 10px;
+
+    outline: none;
+}
+
+body[data-page="new"] .search-input:focus{
+    border-color: #2563eb;
+}
+
+
+/* =========================
+   CLEAR FILTER BUTTON
+========================= */
+
+body[data-page="new"] .clear-btn{
+    padding: 9px 14px;
+
+    border: 1px solid #dc2626;
+    border-radius: 6px;
+
+    background: #fff;
+    color: #dc2626;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+body[data-page="new"] .clear-btn:hover{
+    background: #dc2626;
+    color: #fff;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+body[data-page="new"] .table-wrap{
+    background: #fff;
+
+    padding: 0 20px 20px 20px;
+
+    border-radius: 0 0 10px 10px;
+}
+
+
+body[data-page="new"] table{
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+
+body[data-page="new"] th,
+body[data-page="new"] td{
+    padding: 12px;
+
+    border-bottom: 1px solid #eee;
+
+    text-align: left;
+}
+
+
+/* =========================
+   SORTABLE HEADER
+========================= */
+
+body[data-page="new"] .sortable{
+    cursor: pointer;
+
+    user-select: none;
+}
+
+body[data-page="new"] .sortable:hover{
+    background: #f3f4f6;
+}
+
+body[data-page="new"] .sort-icon{
+    font-size: 12px;
+
+    margin-left: 5px;
+
+    color: #666;
+}
+
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+body[data-page="new"] .badge{
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+}
+
+body[data-page="new"] .new{
+    background: #dbeafe;
+
+    color: #1d4ed8;
+}
+
+body[data-page="new"] .req{
+    background: #fef3c7;
+
+    color: #92400e;
+}
+
+body[data-page="new"] .sub{
+    background: #dcfce7;
+
+    color: #166534;
+}
+
+body[data-page="new"] .done{
+    background: #e5e7eb;
+}
+
+
+/* =========================
+   LINK
+========================= */
+
+body[data-page="new"] td a{
+    color: #2563eb;
+
+    text-decoration: none;
+}
+
+body[data-page="new"] td a:hover{
+    text-decoration: underline;
+}
+
+
+/* =========================
+   NO RESULT
+========================= */
+
+body[data-page="new"] .no-result{
+    display: none;
+
+    text-align: center;
+
+    padding: 30px;
+
+    color: #777;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    body[data-page="new"] .table-header{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    body[data-page="new"] .filter-group{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    body[data-page="new"] .search-input{
+        width: 220px;
+    }
+
+}
+
+
+
+/* =========================================================
+   PAGE: requested.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+/* =========================
+   BODY
+========================= */
+
+body[data-page="requested"]{
+    font-family: Segoe UI, sans-serif;
+    margin: 0;
+    background: #f5f6fa;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+body[data-page="requested"] .sidebar{
+    width: 240px;
+    height: 100vh;
+    background: #0f172a;
+    color: #fff;
+    position: fixed;
+}
+
+body[data-page="requested"] .logo{
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+body[data-page="requested"] .menu a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+body[data-page="requested"] .menu a:hover,
+body[data-page="requested"] .active{
+    background: #dc2626;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+body[data-page="requested"] .main{
+    margin-left: 240px;
+    padding: 30px;
+}
+
+
+/* =========================
+   PAGE TITLE
+========================= */
+
+body[data-page="requested"] .page-title{
+    margin-bottom: 20px;
+}
+
+body[data-page="requested"] .page-title h2{
+    margin: 0;
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+body[data-page="requested"] .table-header{
+    background: #fff;
+
+    padding: 20px;
+
+    border-radius: 10px 10px 0 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+body[data-page="requested"] .table-header h3{
+    margin: 0;
+}
+
+
+/* =========================
+   FILTER GROUP
+========================= */
+
+body[data-page="requested"] .filter-group{
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* =========================
+   SEARCH FIELD DROPDOWN
+========================= */
+
+body[data-page="requested"] .search-field{
+
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    background: #fff;
+
+    font-size: 10px;
+
+    cursor: pointer;
+
+    min-width: 160px;
+
+    outline: none;
+}
+
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+body[data-page="requested"] .search-input{
+
+    width: 250px;
+
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    font-size: 10px;
+
+    outline: none;
+}
+
+body[data-page="requested"] .search-input:focus{
+
+    border-color: #2563eb;
+
+}
+
+
+/* =========================
+   CLEAR FILTER
+========================= */
+
+body[data-page="requested"] .clear-btn{
+
+    padding: 9px 14px;
+
+    border: 1px solid #dc2626;
+
+    border-radius: 6px;
+
+    background: #fff;
+
+    color: #dc2626;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+body[data-page="requested"] .clear-btn:hover{
+
+    background: #dc2626;
+
+    color: #fff;
+
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+body[data-page="requested"] .table-wrap{
+
+    background: #fff;
+
+    padding: 0 20px 20px 20px;
+
+    border-radius: 0 0 10px 10px;
+}
+
+
+body[data-page="requested"] table{
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+
+body[data-page="requested"] th,
+body[data-page="requested"] td{
+
+    padding: 12px;
+
+    border-bottom: 1px solid #eee;
+
+    text-align: left;
+
+}
+
+
+/* =========================
+   SORTABLE HEADER
+========================= */
+
+body[data-page="requested"] .sortable{
+
+    cursor: pointer;
+
+    user-select: none;
+
+}
+
+
+body[data-page="requested"] .sortable:hover{
+
+    background: #f3f4f6;
+
+}
+
+
+body[data-page="requested"] .sort-icon{
+
+    font-size: 12px;
+
+    margin-left: 5px;
+
+    color: #666;
+
+}
+
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+body[data-page="requested"] .badge{
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+}
+
+
+body[data-page="requested"] .new{
+
+    background: #dbeafe;
+
+    color: #1d4ed8;
+
+}
+
+
+body[data-page="requested"] .req{
+
+    background: #fef3c7;
+
+    color: #92400e;
+
+}
+
+
+body[data-page="requested"] .sub{
+
+    background: #dcfce7;
+
+    color: #166534;
+
+}
+
+
+body[data-page="requested"] .done{
+
+    background: #e5e7eb;
+
+}
+
+
+/* =========================
+   LINK
+========================= */
+
+body[data-page="requested"] td a{
+
+    color: #2563eb;
+
+    text-decoration: none;
+
+}
+
+
+body[data-page="requested"] td a:hover{
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================
+   NO RESULT
+========================= */
+
+body[data-page="requested"] .no-result{
+
+    display: none;
+
+    text-align: center;
+
+    padding: 30px;
+
+    color: #777;
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+
+    body[data-page="requested"] .table-header{
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    body[data-page="requested"] .filter-group{
+
+        width: 100%;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    body[data-page="requested"] .search-input{
+
+        width: 220px;
+
+    }
+
+}
+
+
+
+/* =========================================================
+   PAGE: submitted.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+/* =========================
+   BODY
+========================= */
+
+body[data-page="submitted"]{
+    font-family: Segoe UI, sans-serif;
+    margin: 0;
+    background: #f5f6fa;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+body[data-page="submitted"] .sidebar{
+    width: 240px;
+    height: 100vh;
+    background: #0f172a;
+    color: #fff;
+    position: fixed;
+}
+
+body[data-page="submitted"] .logo{
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+body[data-page="submitted"] .menu a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+body[data-page="submitted"] .menu a:hover,
+body[data-page="submitted"] .active{
+    background: #dc2626;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+body[data-page="submitted"] .main{
+    margin-left: 240px;
+    padding: 30px;
+}
+
+
+/* =========================
+   PAGE TITLE
+========================= */
+
+body[data-page="submitted"] .page-title{
+    margin-bottom: 20px;
+}
+
+body[data-page="submitted"] .page-title h2{
+    margin: 0;
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+body[data-page="submitted"] .table-header{
+    background: #fff;
+
+    padding: 20px;
+
+    border-radius: 10px 10px 0 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+body[data-page="submitted"] .table-header h3{
+    margin: 0;
+}
+
+
+/* =========================
+   FILTER GROUP
+========================= */
+
+body[data-page="submitted"] .filter-group{
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* =========================
+   SEARCH FIELD DROPDOWN
+========================= */
+
+body[data-page="submitted"] .search-field{
+
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    background: #fff;
+
+    font-size: 10px;
+
+    cursor: pointer;
+
+    min-width: 160px;
+
+    outline: none;
+}
+
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+body[data-page="submitted"] .search-input{
+
+    width: 250px;
+
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    font-size: 10px;
+
+    outline: none;
+}
+
+body[data-page="submitted"] .search-input:focus{
+
+    border-color: #2563eb;
+
+}
+
+
+/* =========================
+   CLEAR FILTER
+========================= */
+
+body[data-page="submitted"] .clear-btn{
+
+    padding: 9px 14px;
+
+    border: 1px solid #dc2626;
+
+    border-radius: 6px;
+
+    background: #fff;
+
+    color: #dc2626;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+body[data-page="submitted"] .clear-btn:hover{
+
+    background: #dc2626;
+
+    color: #fff;
+
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+body[data-page="submitted"] .table-wrap{
+
+    background: #fff;
+
+    padding: 0 20px 20px 20px;
+
+    border-radius: 0 0 10px 10px;
+}
+
+
+body[data-page="submitted"] table{
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+
+body[data-page="submitted"] th,
+body[data-page="submitted"] td{
+
+    padding: 12px;
+
+    border-bottom: 1px solid #eee;
+
+    text-align: left;
+
+}
+
+
+/* =========================
+   SORTABLE HEADER
+========================= */
+
+body[data-page="submitted"] .sortable{
+
+    cursor: pointer;
+
+    user-select: none;
+
+}
+
+
+body[data-page="submitted"] .sortable:hover{
+
+    background: #f3f4f6;
+
+}
+
+
+body[data-page="submitted"] .sort-icon{
+
+    font-size: 12px;
+
+    margin-left: 5px;
+
+    color: #666;
+
+}
+
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+body[data-page="submitted"] .badge{
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+}
+
+
+body[data-page="submitted"] .new{
+
+    background: #dbeafe;
+
+    color: #1d4ed8;
+
+}
+
+
+body[data-page="submitted"] .req{
+
+    background: #fef3c7;
+
+    color: #92400e;
+
+}
+
+
+body[data-page="submitted"] .sub{
+
+    background: #dcfce7;
+
+    color: #166534;
+
+}
+
+
+body[data-page="submitted"] .done{
+
+    background: #e5e7eb;
+
+}
+
+
+/* =========================
+   LINK
+========================= */
+
+body[data-page="submitted"] td a{
+
+    color: #2563eb;
+
+    text-decoration: none;
+
+}
+
+
+body[data-page="submitted"] td a:hover{
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================
+   NO RESULT
+========================= */
+
+body[data-page="submitted"] .no-result{
+
+    display: none;
+
+    text-align: center;
+
+    padding: 30px;
+
+    color: #777;
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+
+    body[data-page="submitted"] .table-header{
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    body[data-page="submitted"] .filter-group{
+
+        width: 100%;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    body[data-page="submitted"] .search-input{
+
+        width: 220px;
+
+    }
+
+}
+
+
+
+/* =========================================================
+   PAGE: done.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+/* =========================
+   BODY
+========================= */
+
+body[data-page="done"]{
+    font-family: Segoe UI, sans-serif;
+    margin: 0;
+    background: #f5f6fa;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+body[data-page="done"] .sidebar{
+    width: 240px;
+    height: 100vh;
+    background: #0f172a;
+    color: #fff;
+    position: fixed;
+}
+
+body[data-page="done"] .logo{
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+body[data-page="done"] .menu a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+body[data-page="done"] .menu a:hover,
+body[data-page="done"] .active{
+    background: #dc2626;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+body[data-page="done"] .main{
+    margin-left: 240px;
+    padding: 30px;
+}
+
+
+/* =========================
+   TABLE WRAP
+========================= */
+
+body[data-page="done"] .table-wrap{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+body[data-page="done"] .table-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+body[data-page="done"] .table-header h2{
+    margin: 0;
+}
+
+
+/* =========================
+   FILTER GROUP
+========================= */
+
+body[data-page="done"] .filter-group{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+
+/* =========================
+   FILTER DROPDOWN
+========================= */
+
+body[data-page="done"] .filter-field{
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    background: #fff;
+
+    font-size: 10px;
+
+    cursor: pointer;
+    outline: none;
+
+    min-width: 145px;
+}
+
+body[data-page="done"] .filter-field:focus{
+    border-color: #2563eb;
+}
+
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+body[data-page="done"] .search-input{
+    width: 250px;
+
+    padding: 9px 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    font-size: 10px;
+
+    outline: none;
+}
+
+body[data-page="done"] .search-input:focus{
+    border-color: #2563eb;
+}
+
+
+/* =========================
+   CLEAR BUTTON
+========================= */
+
+body[data-page="done"] .clear-btn{
+    padding: 9px 14px;
+
+    border: 1px solid #dc2626;
+    border-radius: 6px;
+
+    background: #fff;
+    color: #dc2626;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+body[data-page="done"] .clear-btn:hover{
+    background: #dc2626;
+    color: #fff;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+body[data-page="done"] table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+body[data-page="done"] th,
+body[data-page="done"] td{
+    padding: 12px;
+
+    border-bottom: 1px solid #eee;
+
+    text-align: left;
+}
+
+
+/* =========================
+   SORTABLE HEADER
+========================= */
+
+body[data-page="done"] .sortable{
+    cursor: pointer;
+    user-select: none;
+}
+
+body[data-page="done"] .sortable:hover{
+    background: #f3f4f6;
+}
+
+body[data-page="done"] .sort-icon{
+    font-size: 11px;
+    margin-left: 5px;
+    color: #666;
+}
+
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+body[data-page="done"] .badge{
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+body[data-page="done"] .new{
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+body[data-page="done"] .req{
+    background: #fef3c7;
+    color: #92400e;
+}
+
+body[data-page="done"] .sub{
+    background: #dcfce7;
+    color: #166534;
+}
+
+body[data-page="done"] .done{
+    background: #e5e7eb;
+    color: #374151;
+}
+
+
+/* =========================
+   LINK
+========================= */
+
+body[data-page="done"] a{
+    color: #2563eb;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    body[data-page="done"] .filter-group{
+        flex-wrap: wrap;
+    }
+
+    body[data-page="done"] .table-header{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}
+
+
+
+/* =========================================================
+   PAGE: case-detail.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+        body[data-page="case-detail"], body[data-page="case-detail"] *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Segoe UI, Tahoma, sans-serif;
+        }
+
+        body[data-page="case-detail"]{
+            background: #f5f6fa;
+        }
+
+
+        /* =========================
+           Sidebar
+        ========================= */
+
+        body[data-page="case-detail"] .sidebar{
+            width: 240px;
+            height: 100vh;
+            background: #0f172a;
+            color: #fff;
+            position: fixed;
+        }
+
+        body[data-page="case-detail"] .logo{
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        body[data-page="case-detail"] .menu a{
+            display: block;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        body[data-page="case-detail"] .menu a:hover,
+body[data-page="case-detail"] .menu .active{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Main
+        ========================= */
+
+        body[data-page="case-detail"] .main{
+            margin-left: 240px;
+            padding: 30px;
+        }
+
+        body[data-page="case-detail"] .section{
+            background: #fff;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+
+        /* =========================
+           Case Detail
+        ========================= */
+
+        body[data-page="case-detail"] .info-grid{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        body[data-page="case-detail"] .info-item label{
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        body[data-page="case-detail"] .info-item div{
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Table
+        ========================= */
+
+        body[data-page="case-detail"] table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        body[data-page="case-detail"] table th{
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        body[data-page="case-detail"] table td{
+            padding: 6px 10px;
+        }
+
+        body[data-page="case-detail"] table input[type="checkbox"]{
+            width: 12px;
+            height: 12px;
+            margin-right: 4px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-detail"] table select{
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fff;
+            font-size: 10px;
+        }
+
+
+        /* =========================
+           Note
+        ========================= */
+
+        body[data-page="case-detail"] .note-box{
+            width: 100%;
+            height: 100px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            resize: none;
+        }
+
+
+        /* =========================
+           Read Only
+        ========================= */
+
+        body[data-page="case-detail"] .readonly{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-detail"] .readonly select{
+            background: #e5e7eb;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-detail"] .readonly input[type="checkbox"]{
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-detail"] .readonly label{
+            color: #555;
+        }
+
+        body[data-page="case-detail"] .note-box.readonly{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+            border-color: #d1d5db;
+        }
+
+
+        /* =========================
+           Buttons
+        ========================= */
+
+        body[data-page="case-detail"] .button-group{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        body[data-page="case-detail"] .btn{
+            border: none;
+            border-radius: 6px;
+            padding: 12px 18px;
+            cursor: pointer;
+            color: #fff;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        body[data-page="case-detail"] .btn-red{
+            background: #dc2626;
+        }
+
+        body[data-page="case-detail"] .btn-green{
+            background: #16a34a;
+        }
+
+        body[data-page="case-detail"] .btn-blue{
+            background: #2563eb;
+        }
+
+        body[data-page="case-detail"] .btn:disabled{
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-detail"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        body[data-page="case-detail"] .document-card-title{
+            font-size: 18px;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        body[data-page="case-detail"] .edit-document-btn{
+            width: 36px;
+            height: 36px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            background: #fff;
+            color: #374151;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        body[data-page="case-detail"] .edit-document-btn:hover{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-detail"] .edit-document-btn:disabled{
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+
+        /* =========================
+           Tabs
+        ========================= */
+
+        body[data-page="case-detail"] .tabs{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        body[data-page="case-detail"] .tab-btn{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #e5e7eb;
+            font-weight: 600;
+        }
+
+        body[data-page="case-detail"] .tab-btn.active{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-detail"] .tab-content{
+            display: none;
+        }
+
+        body[data-page="case-detail"] .tab-content.active{
+            display: block;
+        }
+
+
+        /* =========================
+           Status Progress
+        ========================= */
+
+        body[data-page="case-detail"] .status-progress{
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            margin-bottom: 20px;
+            padding: 0;
+        }
+
+        body[data-page="case-detail"] .status-step{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 60px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-detail"] .status-circle{
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #d1d5db;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 300;
+            z-index: 2;
+        }
+
+        body[data-page="case-detail"] .status-label{
+            margin-top: 3px;
+            font-size: 10px;
+            color: #666;
+        }
+
+
+        /* =========================
+           Current Status
+        ========================= */
+
+        body[data-page="case-detail"] .status-step.active .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-detail"] .status-step.active .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Previous Status
+        ========================= */
+
+        body[data-page="case-detail"] .status-step.completed .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-detail"] .status-step.completed .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Status Line
+        ========================= */
+
+        body[data-page="case-detail"] .status-line{
+            width: 60px;
+            height: 3px;
+            background: #d1d5db;
+            margin-top: 14px;
+            flex: none;
+        }
+
+        body[data-page="case-detail"] .status-line.completed{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Requested Documents
+        ========================= */
+
+        body[data-page="case-detail"] .document-note-grid{
+            display: block;
+        }
+
+        body[data-page="case-detail"] .document-note-grid .section{
+            margin-bottom: 0;
+        }
+
+        body[data-page="case-detail"] .document-table{
+            table-layout: fixed;
+        }
+
+        body[data-page="case-detail"] .document-table th,
+body[data-page="case-detail"] .document-table td{
+            vertical-align: top;
+        }
+
+        body[data-page="case-detail"] .document-table th:nth-child(1){ width: 23%; }
+
+	body[data-page="case-detail"] .document-table th:nth-child(1){ width: 20%; }
+	body[data-page="case-detail"] .document-table th:nth-child(2){ width: 23%; }
+	body[data-page="case-detail"] .document-table th:nth-child(3){ width: 23%; }
+	body[data-page="case-detail"] .document-table th:nth-child(4){ width: 35%; }
+
+        body[data-page="case-detail"] .document-table th,
+body[data-page="case-detail"] .document-table td{
+            padding: 4px 6px;
+        }
+
+        body[data-page="case-detail"] .document-table th{
+            font-size: 11px;
+            color: #4b5563;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        body[data-page="case-detail"] .document-table td{
+            font-size: 11px;
+            line-height: 1.25;
+        }
+
+        body[data-page="case-detail"] .document-table td > label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+        }
+
+        body[data-page="case-detail"] .subtype-list{
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        body[data-page="case-detail"] .subtype-list label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+            font-size: 11px;
+            line-height: 1.2;
+        }
+
+        body[data-page="case-detail"] .document-table select{
+            padding: 5px 7px;
+            min-height: 28px;
+        }
+
+        body[data-page="case-detail"] .remark-box{
+            width: 100%;
+            height: 28px;
+            min-height: 28px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 5px 7px;
+            resize: vertical;
+            overflow: auto;
+            font-family: inherit;
+            font-size: 10px;
+            line-height: 15px;
+            box-sizing: border-box;
+        }
+
+        body[data-page="case-detail"] .document-row.disabled .subtype-list,
+body[data-page="case-detail"] .document-row.disabled select,
+body[data-page="case-detail"] .document-row.disabled .remark-box{
+            opacity: 0.55;
+        }
+
+        @media (max-width: 1100px) {
+            body[data-page="case-detail"] .document-table th,
+body[data-page="case-detail"] .document-table td{
+                padding: 6px;
+            }
+        }
+
+        /* =========================
+           Appointment Date
+        ========================= */
+
+        body[data-page="case-detail"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+
+        body[data-page="case-detail"] .appointment-row{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 8px;
+            margin-bottom: 4px;
+            justify-content: flex-end;
+            border-radius: 6px;
+        }
+
+        body[data-page="case-detail"] .appointment-row label{
+            min-width: 92px;
+            font-size: 11px;
+            color: #4b5563;
+            font-weight: 600;
+        }
+
+        body[data-page="case-detail"] .appointment-row input[type="date"]{
+            width: 150px;
+            height: 28px;
+            padding: 3px 7px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            background: #fff;
+            font-size: 11px;
+        }
+
+        body[data-page="case-detail"] .appointment-row input[type="date"]:disabled{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 700px) {
+            body[data-page="case-detail"] .appointment-row{
+                flex-wrap: wrap;
+            }
+
+            body[data-page="case-detail"] .appointment-row label{
+                min-width: auto;
+            }
+        }
+
+        /* =========================
+           History
+        ========================= */
+
+        body[data-page="case-detail"] #history thead th{
+            text-align: left;
+        }
+
+
+        /* =========================
+           Responsive
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            body[data-page="case-detail"] .document-note-grid{
+                grid-template-columns: 1fr;
+            }
+
+            body[data-page="case-detail"] .info-grid{
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+    
+
+/* =========================================================
+   PAGE: case-requested.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+        body[data-page="case-requested"], body[data-page="case-requested"] *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Segoe UI, Tahoma, sans-serif;
+        }
+
+        body[data-page="case-requested"]{
+            background: #f5f6fa;
+        }
+
+
+        /* =========================
+           Sidebar
+        ========================= */
+
+        body[data-page="case-requested"] .sidebar{
+            width: 240px;
+            height: 100vh;
+            background: #0f172a;
+            color: #fff;
+            position: fixed;
+        }
+
+        body[data-page="case-requested"] .logo{
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        body[data-page="case-requested"] .menu a{
+            display: block;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        body[data-page="case-requested"] .menu a:hover,
+body[data-page="case-requested"] .menu .active{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Main
+        ========================= */
+
+        body[data-page="case-requested"] .main{
+            margin-left: 240px;
+            padding: 30px;
+        }
+
+        body[data-page="case-requested"] .section{
+            background: #fff;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+
+        /* =========================
+           Case Detail
+        ========================= */
+
+        body[data-page="case-requested"] .info-grid{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        body[data-page="case-requested"] .info-item label{
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        body[data-page="case-requested"] .info-item div{
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Table
+        ========================= */
+
+        body[data-page="case-requested"] table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        body[data-page="case-requested"] table th{
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        body[data-page="case-requested"] table td{
+            padding: 6px 10px;
+        }
+
+        body[data-page="case-requested"] table input[type="checkbox"]{
+            width: 12px;
+            height: 12px;
+            margin-right: 4px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-requested"] table select{
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fff;
+            font-size: 10px;
+        }
+
+
+        /* =========================
+           Note
+        ========================= */
+
+        body[data-page="case-requested"] .note-box{
+            width: 100%;
+            height: 100px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            resize: none;
+        }
+
+
+        /* =========================
+           Read Only
+        ========================= */
+
+        body[data-page="case-requested"] .readonly{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-requested"] .readonly select{
+            background: #e5e7eb;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-requested"] .readonly input[type="checkbox"]{
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-requested"] .readonly label{
+            color: #555;
+        }
+
+        body[data-page="case-requested"] .note-box.readonly{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+            border-color: #d1d5db;
+        }
+
+
+        /* =========================
+           Buttons
+        ========================= */
+
+        body[data-page="case-requested"] .button-group{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        body[data-page="case-requested"] .btn{
+            border: none;
+            border-radius: 6px;
+            padding: 12px 18px;
+            cursor: pointer;
+            color: #fff;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        body[data-page="case-requested"] .btn-red{
+            background: #dc2626;
+        }
+
+        body[data-page="case-requested"] .btn-green{
+            background: #16a34a;
+        }
+
+        body[data-page="case-requested"] .btn-blue{
+            background: #2563eb;
+        }
+
+        body[data-page="case-requested"] .btn:disabled{
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-requested"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        body[data-page="case-requested"] .document-card-title{
+            font-size: 18px;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        body[data-page="case-requested"] .edit-document-btn{
+            width: 36px;
+            height: 36px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            background: #fff;
+            color: #374151;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        body[data-page="case-requested"] .edit-document-btn:hover{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-requested"] .edit-document-btn:disabled{
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+
+        /* =========================
+           Tabs
+        ========================= */
+
+        body[data-page="case-requested"] .tabs{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        body[data-page="case-requested"] .tab-btn{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #e5e7eb;
+            font-weight: 600;
+        }
+
+        body[data-page="case-requested"] .tab-btn.active{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-requested"] .tab-content{
+            display: none;
+        }
+
+        body[data-page="case-requested"] .tab-content.active{
+            display: block;
+        }
+
+
+        /* =========================
+           Status Progress
+        ========================= */
+
+        body[data-page="case-requested"] .status-progress{
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            margin-bottom: 20px;
+            padding: 0;
+        }
+
+        body[data-page="case-requested"] .status-step{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 60px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-requested"] .status-circle{
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #d1d5db;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 300;
+            z-index: 2;
+        }
+
+        body[data-page="case-requested"] .status-label{
+            margin-top: 3px;
+            font-size: 10px;
+            color: #666;
+        }
+
+
+        /* =========================
+           Current Status
+        ========================= */
+
+        body[data-page="case-requested"] .status-step.active .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-requested"] .status-step.active .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Previous Status
+        ========================= */
+
+        body[data-page="case-requested"] .status-step.completed .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-requested"] .status-step.completed .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Status Line
+        ========================= */
+
+        body[data-page="case-requested"] .status-line{
+            width: 60px;
+            height: 3px;
+            background: #d1d5db;
+            margin-top: 14px;
+            flex: none;
+        }
+
+        body[data-page="case-requested"] .status-line.completed{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Requested Documents
+        ========================= */
+
+        body[data-page="case-requested"] .document-note-grid{
+            display: block;
+        }
+
+        body[data-page="case-requested"] .document-note-grid .section{
+            margin-bottom: 0;
+        }
+
+        body[data-page="case-requested"] .document-table{
+            table-layout: fixed;
+        }
+
+        body[data-page="case-requested"] .document-table th,
+body[data-page="case-requested"] .document-table td{
+            vertical-align: top;
+        }
+
+        body[data-page="case-requested"] .document-table th:nth-child(1){ width: 23%; }
+
+	body[data-page="case-requested"] .document-table th:nth-child(1){ width: 20%; }
+	body[data-page="case-requested"] .document-table th:nth-child(2){ width: 23%; }
+	body[data-page="case-requested"] .document-table th:nth-child(3){ width: 23%; }
+	body[data-page="case-requested"] .document-table th:nth-child(4){ width: 35%; }
+
+        body[data-page="case-requested"] .document-table th,
+body[data-page="case-requested"] .document-table td{
+            padding: 4px 6px;
+        }
+
+        body[data-page="case-requested"] .document-table th{
+            font-size: 11px;
+            color: #4b5563;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        body[data-page="case-requested"] .document-table td{
+            font-size: 11px;
+            line-height: 1.25;
+        }
+
+        body[data-page="case-requested"] .document-table td > label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+        }
+
+        body[data-page="case-requested"] .subtype-list{
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        body[data-page="case-requested"] .subtype-list label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+            font-size: 11px;
+            line-height: 1.2;
+        }
+
+        body[data-page="case-requested"] .document-table select{
+            padding: 5px 7px;
+            min-height: 28px;
+        }
+
+        body[data-page="case-requested"] .remark-box{
+            width: 100%;
+            height: 28px;
+            min-height: 28px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 5px 7px;
+            resize: vertical;
+            overflow: auto;
+            font-family: inherit;
+            font-size: 10px;
+            line-height: 15px;
+            box-sizing: border-box;
+        }
+
+        body[data-page="case-requested"] .document-row.disabled .subtype-list,
+body[data-page="case-requested"] .document-row.disabled select,
+body[data-page="case-requested"] .document-row.disabled .remark-box{
+            opacity: 0.55;
+        }
+
+        @media (max-width: 1100px) {
+            body[data-page="case-requested"] .document-table th,
+body[data-page="case-requested"] .document-table td{
+                padding: 6px;
+            }
+        }
+
+        /* =========================
+           Appointment Date
+        ========================= */
+
+        body[data-page="case-requested"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+
+        body[data-page="case-requested"] .appointment-row{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 8px;
+            margin-bottom: 4px;
+            justify-content: flex-end;
+            border-radius: 6px;
+        }
+
+        body[data-page="case-requested"] .appointment-row label{
+            min-width: 92px;
+            font-size: 11px;
+            color: #4b5563;
+            font-weight: 600;
+        }
+
+        body[data-page="case-requested"] .appointment-row input[type="date"]{
+            width: 150px;
+            height: 28px;
+            padding: 3px 7px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            background: #fff;
+            font-size: 11px;
+        }
+
+        body[data-page="case-requested"] .appointment-row input[type="date"]:disabled{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 700px) {
+            body[data-page="case-requested"] .appointment-row{
+                flex-wrap: wrap;
+            }
+
+            body[data-page="case-requested"] .appointment-row label{
+                min-width: auto;
+            }
+        }
+
+        /* =========================
+           History
+        ========================= */
+
+        body[data-page="case-requested"] #history thead th{
+            text-align: left;
+        }
+
+
+        /* =========================
+           Responsive
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            body[data-page="case-requested"] .document-note-grid{
+                grid-template-columns: 1fr;
+            }
+
+            body[data-page="case-requested"] .info-grid{
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+    
+
+/* =========================================================
+   PAGE: case-submitted.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+        body[data-page="case-submitted"], body[data-page="case-submitted"] *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Segoe UI, Tahoma, sans-serif;
+        }
+
+        body[data-page="case-submitted"]{
+            background: #f5f6fa;
+        }
+
+
+        /* =========================
+           Sidebar
+        ========================= */
+
+        body[data-page="case-submitted"] .sidebar{
+            width: 240px;
+            height: 100vh;
+            background: #0f172a;
+            color: #fff;
+            position: fixed;
+        }
+
+        body[data-page="case-submitted"] .logo{
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        body[data-page="case-submitted"] .menu a{
+            display: block;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        body[data-page="case-submitted"] .menu a:hover,
+body[data-page="case-submitted"] .menu .active{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Main
+        ========================= */
+
+        body[data-page="case-submitted"] .main{
+            margin-left: 240px;
+            padding: 30px;
+        }
+
+        body[data-page="case-submitted"] .section{
+            background: #fff;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+
+        /* =========================
+           Case Detail
+        ========================= */
+
+        body[data-page="case-submitted"] .info-grid{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        body[data-page="case-submitted"] .info-item label{
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        body[data-page="case-submitted"] .info-item div{
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Table
+        ========================= */
+
+        body[data-page="case-submitted"] table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        body[data-page="case-submitted"] table th{
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        body[data-page="case-submitted"] table td{
+            padding: 6px 10px;
+        }
+
+        body[data-page="case-submitted"] table input[type="checkbox"]{
+            width: 12px;
+            height: 12px;
+            margin-right: 4px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-submitted"] table select{
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fff;
+            font-size: 10px;
+        }
+
+
+        /* =========================
+           Note
+        ========================= */
+
+        body[data-page="case-submitted"] .note-box{
+            width: 100%;
+            height: 100px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            resize: none;
+        }
+
+
+        /* =========================
+           Read Only
+        ========================= */
+
+        body[data-page="case-submitted"] .readonly{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-submitted"] .readonly select{
+            background: #e5e7eb;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-submitted"] .readonly input[type="checkbox"]{
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-submitted"] .readonly label{
+            color: #555;
+        }
+
+        body[data-page="case-submitted"] .note-box.readonly{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+            border-color: #d1d5db;
+        }
+
+
+        /* =========================
+           Buttons
+        ========================= */
+
+        body[data-page="case-submitted"] .button-group{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        body[data-page="case-submitted"] .btn{
+            border: none;
+            border-radius: 6px;
+            padding: 12px 18px;
+            cursor: pointer;
+            color: #fff;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        body[data-page="case-submitted"] .btn-red{
+            background: #dc2626;
+        }
+
+        body[data-page="case-submitted"] .btn-green{
+            background: #16a34a;
+        }
+
+        body[data-page="case-submitted"] .btn-blue{
+            background: #2563eb;
+        }
+
+        body[data-page="case-submitted"] .btn:disabled{
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-submitted"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        body[data-page="case-submitted"] .document-card-title{
+            font-size: 18px;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        body[data-page="case-submitted"] .edit-document-btn{
+            width: 36px;
+            height: 36px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            background: #fff;
+            color: #374151;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        body[data-page="case-submitted"] .edit-document-btn:hover{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-submitted"] .edit-document-btn:disabled{
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+
+        /* =========================
+           Tabs
+        ========================= */
+
+        body[data-page="case-submitted"] .tabs{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        body[data-page="case-submitted"] .tab-btn{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #e5e7eb;
+            font-weight: 600;
+        }
+
+        body[data-page="case-submitted"] .tab-btn.active{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-submitted"] .tab-content{
+            display: none;
+        }
+
+        body[data-page="case-submitted"] .tab-content.active{
+            display: block;
+        }
+
+
+        /* =========================
+           Status Progress
+        ========================= */
+
+        body[data-page="case-submitted"] .status-progress{
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            margin-bottom: 20px;
+            padding: 0;
+        }
+
+        body[data-page="case-submitted"] .status-step{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 60px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-submitted"] .status-circle{
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #d1d5db;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 300;
+            z-index: 2;
+        }
+
+        body[data-page="case-submitted"] .status-label{
+            margin-top: 3px;
+            font-size: 10px;
+            color: #666;
+        }
+
+
+        /* =========================
+           Current Status
+        ========================= */
+
+        body[data-page="case-submitted"] .status-step.active .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-submitted"] .status-step.active .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Previous Status
+        ========================= */
+
+        body[data-page="case-submitted"] .status-step.completed .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-submitted"] .status-step.completed .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Status Line
+        ========================= */
+
+        body[data-page="case-submitted"] .status-line{
+            width: 60px;
+            height: 3px;
+            background: #d1d5db;
+            margin-top: 14px;
+            flex: none;
+        }
+
+        body[data-page="case-submitted"] .status-line.completed{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Requested Documents
+        ========================= */
+
+        body[data-page="case-submitted"] .document-note-grid{
+            display: block;
+        }
+
+        body[data-page="case-submitted"] .document-note-grid .section{
+            margin-bottom: 0;
+        }
+
+        body[data-page="case-submitted"] .document-table{
+            table-layout: fixed;
+        }
+
+        body[data-page="case-submitted"] .document-table th,
+body[data-page="case-submitted"] .document-table td{
+            vertical-align: top;
+        }
+
+        body[data-page="case-submitted"] .document-table th:nth-child(1){ width: 23%; }
+
+	body[data-page="case-submitted"] .document-table th:nth-child(1){ width: 20%; }
+	body[data-page="case-submitted"] .document-table th:nth-child(2){ width: 23%; }
+	body[data-page="case-submitted"] .document-table th:nth-child(3){ width: 23%; }
+	body[data-page="case-submitted"] .document-table th:nth-child(4){ width: 35%; }
+
+        body[data-page="case-submitted"] .document-table th,
+body[data-page="case-submitted"] .document-table td{
+            padding: 4px 6px;
+        }
+
+        body[data-page="case-submitted"] .document-table th{
+            font-size: 11px;
+            color: #4b5563;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        body[data-page="case-submitted"] .document-table td{
+            font-size: 11px;
+            line-height: 1.25;
+        }
+
+        body[data-page="case-submitted"] .document-table td > label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+        }
+
+        body[data-page="case-submitted"] .subtype-list{
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        body[data-page="case-submitted"] .subtype-list label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+            font-size: 11px;
+            line-height: 1.2;
+        }
+
+        body[data-page="case-submitted"] .document-table select{
+            padding: 5px 7px;
+            min-height: 28px;
+        }
+
+        body[data-page="case-submitted"] .remark-box{
+            width: 100%;
+            height: 28px;
+            min-height: 28px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 5px 7px;
+            resize: vertical;
+            overflow: auto;
+            font-family: inherit;
+            font-size: 10px;
+            line-height: 15px;
+            box-sizing: border-box;
+        }
+
+        body[data-page="case-submitted"] .document-row.disabled .subtype-list,
+body[data-page="case-submitted"] .document-row.disabled select,
+body[data-page="case-submitted"] .document-row.disabled .remark-box{
+            opacity: 0.55;
+        }
+
+        @media (max-width: 1100px) {
+            body[data-page="case-submitted"] .document-table th,
+body[data-page="case-submitted"] .document-table td{
+                padding: 6px;
+            }
+        }
+
+        /* =========================
+           Appointment Date
+        ========================= */
+
+        body[data-page="case-submitted"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+
+        body[data-page="case-submitted"] .appointment-row{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 8px;
+            margin-bottom: 4px;
+            justify-content: flex-end;
+            border-radius: 6px;
+        }
+
+        body[data-page="case-submitted"] .appointment-row label{
+            min-width: 92px;
+            font-size: 11px;
+            color: #4b5563;
+            font-weight: 600;
+        }
+
+        body[data-page="case-submitted"] .appointment-row input[type="date"]{
+            width: 150px;
+            height: 28px;
+            padding: 3px 7px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            background: #fff;
+            font-size: 11px;
+        }
+
+        body[data-page="case-submitted"] .appointment-row input[type="date"]:disabled{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 700px) {
+            body[data-page="case-submitted"] .appointment-row{
+                flex-wrap: wrap;
+            }
+
+            body[data-page="case-submitted"] .appointment-row label{
+                min-width: auto;
+            }
+        }
+
+        /* =========================
+           History
+        ========================= */
+
+        body[data-page="case-submitted"] #history thead th{
+            text-align: left;
+        }
+
+
+        /* =========================
+           Responsive
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            body[data-page="case-submitted"] .document-note-grid{
+                grid-template-columns: 1fr;
+            }
+
+            body[data-page="case-submitted"] .info-grid{
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+    
+
+/* =========================================================
+   PAGE: case-done.html
+   Source styles preserved and scoped to this page only.
+   ========================================================= */
+
+
+        body[data-page="case-done"], body[data-page="case-done"] *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Segoe UI, Tahoma, sans-serif;
+        }
+
+        body[data-page="case-done"]{
+            background: #f5f6fa;
+        }
+
+
+        /* =========================
+           Sidebar
+        ========================= */
+
+        body[data-page="case-done"] .sidebar{
+            width: 240px;
+            height: 100vh;
+            background: #0f172a;
+            color: #fff;
+            position: fixed;
+        }
+
+        body[data-page="case-done"] .logo{
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        body[data-page="case-done"] .menu a{
+            display: block;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        body[data-page="case-done"] .menu a:hover,
+body[data-page="case-done"] .menu .active{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Main
+        ========================= */
+
+        body[data-page="case-done"] .main{
+            margin-left: 240px;
+            padding: 30px;
+        }
+
+        body[data-page="case-done"] .section{
+            background: #fff;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+
+        /* =========================
+           Case Detail
+        ========================= */
+
+        body[data-page="case-done"] .info-grid{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        body[data-page="case-done"] .info-item label{
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        body[data-page="case-done"] .info-item div{
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Table
+        ========================= */
+
+        body[data-page="case-done"] table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        body[data-page="case-done"] table th{
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        body[data-page="case-done"] table td{
+            padding: 6px 10px;
+        }
+
+        body[data-page="case-done"] table input[type="checkbox"]{
+            width: 12px;
+            height: 12px;
+            margin-right: 4px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-done"] table select{
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fff;
+            font-size: 10px;
+        }
+
+
+        /* =========================
+           Note
+        ========================= */
+
+        body[data-page="case-done"] .note-box{
+            width: 100%;
+            height: 100px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            resize: none;
+        }
+
+
+        /* =========================
+           Read Only
+        ========================= */
+
+        body[data-page="case-done"] .readonly{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-done"] .readonly select{
+            background: #e5e7eb;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-done"] .readonly input[type="checkbox"]{
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-done"] .readonly label{
+            color: #555;
+        }
+
+        body[data-page="case-done"] .note-box.readonly{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+            border-color: #d1d5db;
+        }
+
+
+        /* =========================
+           Buttons
+        ========================= */
+
+        body[data-page="case-done"] .button-group{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        body[data-page="case-done"] .btn{
+            border: none;
+            border-radius: 6px;
+            padding: 12px 18px;
+            cursor: pointer;
+            color: #fff;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        body[data-page="case-done"] .btn-red{
+            background: #dc2626;
+        }
+
+        body[data-page="case-done"] .btn-green{
+            background: #16a34a;
+        }
+
+        body[data-page="case-done"] .btn-blue{
+            background: #2563eb;
+        }
+
+        body[data-page="case-done"] .btn:disabled{
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        body[data-page="case-done"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        body[data-page="case-done"] .document-card-title{
+            font-size: 18px;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        body[data-page="case-done"] .edit-document-btn{
+            width: 36px;
+            height: 36px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            background: #fff;
+            color: #374151;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        body[data-page="case-done"] .edit-document-btn:hover{
+            background: #f3f4f6;
+        }
+
+        body[data-page="case-done"] .edit-document-btn:disabled{
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+
+        /* =========================
+           Tabs
+        ========================= */
+
+        body[data-page="case-done"] .tabs{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        body[data-page="case-done"] .tab-btn{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #e5e7eb;
+            font-weight: 600;
+        }
+
+        body[data-page="case-done"] .tab-btn.active{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-done"] .tab-content{
+            display: none;
+        }
+
+        body[data-page="case-done"] .tab-content.active{
+            display: block;
+        }
+
+
+        /* =========================
+           Status Progress
+        ========================= */
+
+        body[data-page="case-done"] .status-progress{
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            margin-bottom: 20px;
+            padding: 0;
+        }
+
+        body[data-page="case-done"] .status-step{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 60px;
+            cursor: pointer;
+        }
+
+        body[data-page="case-done"] .status-circle{
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #d1d5db;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 300;
+            z-index: 2;
+        }
+
+        body[data-page="case-done"] .status-label{
+            margin-top: 3px;
+            font-size: 10px;
+            color: #666;
+        }
+
+
+        /* =========================
+           Current Status
+        ========================= */
+
+        body[data-page="case-done"] .status-step.active .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-done"] .status-step.active .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Previous Status
+        ========================= */
+
+        body[data-page="case-done"] .status-step.completed .status-circle{
+            background: #dc2626;
+            color: #fff;
+        }
+
+        body[data-page="case-done"] .status-step.completed .status-label{
+            color: #333;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           Status Line
+        ========================= */
+
+        body[data-page="case-done"] .status-line{
+            width: 60px;
+            height: 3px;
+            background: #d1d5db;
+            margin-top: 14px;
+            flex: none;
+        }
+
+        body[data-page="case-done"] .status-line.completed{
+            background: #dc2626;
+        }
+
+
+        /* =========================
+           Requested Documents
+        ========================= */
+
+        body[data-page="case-done"] .document-note-grid{
+            display: block;
+        }
+
+        body[data-page="case-done"] .document-note-grid .section{
+            margin-bottom: 0;
+        }
+
+        body[data-page="case-done"] .document-table{
+            table-layout: fixed;
+        }
+
+        body[data-page="case-done"] .document-table th,
+body[data-page="case-done"] .document-table td{
+            vertical-align: top;
+        }
+
+        body[data-page="case-done"] .document-table th:nth-child(1){ width: 23%; }
+
+	body[data-page="case-done"] .document-table th:nth-child(1){ width: 20%; }
+	body[data-page="case-done"] .document-table th:nth-child(2){ width: 23%; }
+	body[data-page="case-done"] .document-table th:nth-child(3){ width: 23%; }
+	body[data-page="case-done"] .document-table th:nth-child(4){ width: 35%; }
+
+        body[data-page="case-done"] .document-table th,
+body[data-page="case-done"] .document-table td{
+            padding: 4px 6px;
+        }
+
+        body[data-page="case-done"] .document-table th{
+            font-size: 11px;
+            color: #4b5563;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        body[data-page="case-done"] .document-table td{
+            font-size: 11px;
+            line-height: 1.25;
+        }
+
+        body[data-page="case-done"] .document-table td > label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+        }
+
+        body[data-page="case-done"] .subtype-list{
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        body[data-page="case-done"] .subtype-list label{
+            display: flex;
+            align-items: flex-start;
+            gap: 3px;
+            font-size: 11px;
+            line-height: 1.2;
+        }
+
+        body[data-page="case-done"] .document-table select{
+            padding: 5px 7px;
+            min-height: 28px;
+        }
+
+        body[data-page="case-done"] .remark-box{
+            width: 100%;
+            height: 28px;
+            min-height: 28px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 5px 7px;
+            resize: vertical;
+            overflow: auto;
+            font-family: inherit;
+            font-size: 10px;
+            line-height: 15px;
+            box-sizing: border-box;
+        }
+
+        body[data-page="case-done"] .document-row.disabled .subtype-list,
+body[data-page="case-done"] .document-row.disabled select,
+body[data-page="case-done"] .document-row.disabled .remark-box{
+            opacity: 0.55;
+        }
+
+        @media (max-width: 1100px) {
+            body[data-page="case-done"] .document-table th,
+body[data-page="case-done"] .document-table td{
+                padding: 6px;
+            }
+        }
+
+        /* =========================
+           Appointment Date
+        ========================= */
+
+        body[data-page="case-done"] .document-card-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+
+        body[data-page="case-done"] .appointment-row{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 8px;
+            margin-bottom: 4px;
+            justify-content: flex-end;
+            border-radius: 6px;
+        }
+
+        body[data-page="case-done"] .appointment-row label{
+            min-width: 92px;
+            font-size: 11px;
+            color: #4b5563;
+            font-weight: 600;
+        }
+
+        body[data-page="case-done"] .appointment-row input[type="date"]{
+            width: 150px;
+            height: 28px;
+            padding: 3px 7px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            background: #fff;
+            font-size: 11px;
+        }
+
+        body[data-page="case-done"] .appointment-row input[type="date"]:disabled{
+            background: #f3f4f6;
+            color: #555;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 700px) {
+            body[data-page="case-done"] .appointment-row{
+                flex-wrap: wrap;
+            }
+
+            body[data-page="case-done"] .appointment-row label{
+                min-width: auto;
+            }
+        }
+
+        /* =========================
+           History
+        ========================= */
+
+        body[data-page="case-done"] #history thead th{
+            text-align: left;
+        }
+
+
+        /* =========================
+           Responsive
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            body[data-page="case-done"] .document-note-grid{
+                grid-template-columns: 1fr;
+            }
+
+            body[data-page="case-done"] .info-grid{
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+    
