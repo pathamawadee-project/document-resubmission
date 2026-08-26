@@ -1,0 +1,777 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Case Detail</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body data-page="case-requested">
+
+
+    <!-- =========================
+         Sidebar
+    ========================= -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+            AIRA & AIFUL
+        </div>
+
+        <div class="menu">
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="new.html" id="menu-new">
+                New
+            </a>
+
+            <a href="requested.html" id="menu-requested">
+                Requested
+            </a>
+
+            <a href="submitted.html" id="menu-submitted">
+                Submitted
+            </a>
+
+            <a href="done.html" id="menu-done">
+                Done
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         Main
+    ========================= -->
+
+    <div class="main">
+
+
+        <!-- =========================
+             Tabs
+        ========================= -->
+
+        <div class="tabs">
+
+            <button
+                class="tab-btn active"
+                onclick="openTab('caseinfo', this)"
+            >
+                Case Info
+            </button>
+
+            <button
+                class="tab-btn"
+                onclick="openTab('history', this)"
+            >
+                Activity History
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             CASE INFO
+        ========================= -->
+
+        <div id="caseinfo" class="tab-content active">
+
+
+            <!-- =========================
+                 Status Progress
+            ========================= -->
+
+            <div class="status-progress">
+
+                <!-- 1 New -->
+
+                <div
+                    class="status-step"
+                    onclick="setStatus(1)"
+                >
+
+                    <div class="status-circle">
+                        1
+                    </div>
+
+                    <div class="status-label">
+                        New
+                    </div>
+
+                </div>
+
+
+                <div class="status-line"></div>
+
+
+                <!-- 2 Requested -->
+
+                <div
+                    class="status-step"
+                    onclick="setStatus(2)"
+                >
+
+                    <div class="status-circle">
+                        2
+                    </div>
+
+                    <div class="status-label">
+                        Requested
+                    </div>
+
+                </div>
+
+
+                <div class="status-line"></div>
+
+
+                <!-- 3 Submitted -->
+
+                <div
+                    class="status-step"
+                    onclick="setStatus(3)"
+                >
+
+                    <div class="status-circle">
+                        3
+                    </div>
+
+                    <div class="status-label">
+                        Submitted
+                    </div>
+
+                </div>
+
+
+                <div class="status-line"></div>
+
+
+                <!-- 4 Done -->
+
+                <div
+                    class="status-step"
+                    onclick="setStatus(4)"
+                >
+
+                    <div class="status-circle">
+                        4
+                    </div>
+
+                    <div class="status-label">
+                        Done
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 Case Detail
+            ========================= -->
+
+            <div class="section">
+
+                <h3>
+                    Case Detail
+                </h3>
+
+                <br>
+
+
+                <div class="info-grid">
+
+
+                    <!-- Register Date -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Register Date
+                        </label>
+
+                        <div id="registerDate">
+                            14/08/2569 12:04
+                        </div>
+
+                    </div>
+
+
+                    <!-- Customer No -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Customer No
+                        </label>
+
+                        <div id="idCard">
+                            300000000x
+                        </div>
+
+                    </div>
+
+
+                    <!-- Customer Name -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Customer Name
+                        </label>
+
+                        <div id="customerName">
+                            xxxxx xxxxx
+                        </div>
+
+                    </div>
+
+
+                    <!-- Phone Number -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Phone Number
+                        </label>
+
+                        <div id="phoneNumber">
+                            xxx-xxx-xxxx
+                        </div>
+
+                    </div>
+
+
+                    <!-- Create Date -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Create Date (กด hold ใน LOS)
+                        </label>
+
+                        <div id="holdDate">
+                            16/08/2569 09:35
+                        </div>
+
+                    </div>
+
+
+                    <!-- Case Aging -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Case Aging
+                        </label>
+
+                        <div id="aging">
+                            1 Day
+                        </div>
+
+                    </div>
+
+
+                    <!-- Request Count -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Request Count (ID)
+                        </label>
+
+                        <div id="requestCount">
+                            01
+                        </div>
+
+                    </div>
+
+
+                    <!-- Submission Count -->
+
+                    <div class="info-item">
+
+                        <label>
+                            Submission Count
+                        </label>
+
+                        <div id="submissionCount">
+                            00
+                        </div>
+
+                    </div>
+
+
+                    <!-- =========================
+                         Status Date
+                    ========================= -->
+
+                    <div
+                        class="info-item"
+                        id="statusDateItem"
+                        style="display: none;"
+                    >
+
+                        <label id="statusDateLabel">
+                            Request Date
+                        </label>
+
+                        <div id="statusDate">
+                            15/08/2569 11:23
+                        </div>
+
+                    </div>
+
+
+                    <!-- =========================
+                         Status Aging
+                    ========================= -->
+
+                    <div
+                        class="info-item"
+                        id="statusAgingItem"
+                        style="display: none;"
+                    >
+
+                        <label id="statusAgingLabel">
+                            Request Aging
+                        </label>
+
+                        <div id="statusAging">
+                            1 Day
+                        </div>
+
+                    </div>
+
+
+                    <!-- =========================
+                         Owner
+                    ========================= -->
+
+                    <div
+                        class="info-item"
+                        id="ownerItem"
+                    >
+
+                        <label>
+                            Owner
+                        </label>
+
+                        <div id="owner">
+                            Agent001
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 Requested Documents
+            ========================= -->
+
+            <div class="document-note-grid">
+
+                <div class="section" id="requestedDocumentsSection">
+
+                    <div class="document-card-header">
+                        <div class="document-card-title">Requested Documents</div>
+
+                        <button
+                            id="editDocumentsBtn"
+                            class="edit-document-btn"
+                            type="button"
+                            title="Edit requested documents"
+                            aria-label="Edit requested documents"
+                            onclick="confirmEditDocuments()"
+                        >
+                            ✎
+                        </button>
+                    </div>
+
+                    <div class="appointment-row">
+                        <label for="appointmentDate">Appointment Date</label>
+                        <input
+                            type="date"
+                            id="appointmentDate"
+                            name="appointmentDate"
+                        >
+                    </div>
+
+                    <table class="document-table">
+
+                        <thead>
+                            <tr>
+                                <th>Type*</th>
+                                <th>Sub-Type*</th>
+                                <th>Reason</th>
+                                <th>Remark</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="document-row disabled" data-type="statement" data-single-subtype="true">
+                                <td>
+                                    <label>
+                                        <input type="checkbox" id="doc_statement" class="document-type" name="document" value="statement" onchange="toggleDocumentRow('statement')">
+                                        บัตรประชาชน
+                                    </label>
+                                </td>
+                                <td>
+                                    <div class="subtype-list">
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_statement" value="1" disabled>
+                                            บัตรประชาชน
+                                        </label>
+                                    </div>
+                                </td>
+                                <td>
+                                    <select id="reason_statement" name="reason_statement" disabled>
+                                        <option value="">-- Select Reason --</option>
+                                        <option value="unclear">เอกสารไม่ชัดเจน</option>
+                                        <option value="expired">บัตรประชาชนหมดอายุ</option>
+                                        <option value="additional">บัตรประชาชนชำรุด</option>
+                                    </select>
+                                </td>
+                                <td>
+                                    <textarea id="remark_statement" class="remark-box" rows="1" maxlength="200" placeholder="Max Length: 200 characters" disabled></textarea>
+                                </td>
+                            </tr>
+
+                            <tr class="document-row disabled" data-type="payslip" data-single-subtype="true">
+                                <td>
+                                    <label>
+                                        <input type="checkbox" id="doc_payslip" class="document-type" name="document" value="payslip" onchange="toggleDocumentRow('payslip')">
+                                        สลิปเงินเดือน
+                                    </label>
+                                </td>
+                                <td>
+                                    <div class="subtype-list">
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_payslip" value="1" disabled>
+                                            สลิปเงินเดือน
+                                        </label>
+                                    </div>
+                                </td>
+                                <td>
+                                    <select id="reason_payslip" name="reason_payslip" disabled>
+                                        <option value="">-- Select Reason --</option>
+                                        <option value="unclear">เอกสารไม่ชัดเจน</option>
+                                        <option value="expired">เอกสารหมดอายุ</option>
+                                        <option value="additional">รายละเอียดในเอกสารไม่ถูกต้อง</option>
+                                    </select>
+                                </td>
+                                <td>
+                                    <textarea id="remark_payslip" class="remark-box" rows="1" maxlength="200" placeholder="Max Length: 200 characters" disabled></textarea>
+                                </td>
+                            </tr>
+
+                            <tr class="document-row disabled" data-type="bankbook" data-single-subtype="true">
+                                <td>
+                                    <label>
+                                        <input type="checkbox" id="doc_bankbook" class="document-type" name="document" value="bankbook" onchange="toggleDocumentRow('bankbook')">
+                                        หนังสือรับรองเงินเดือน
+                                    </label>
+                                </td>
+                                <td>
+                                    <div class="subtype-list">
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_bankbook" value="1" disabled>
+                                            หนังสือรับรองเงินเดือน
+                                        </label>
+                                    </div>
+                                </td>
+                                <td>
+                                    <select id="reason_bankbook" name="reason_bankbook" disabled>
+                                        <option value="">-- Select Reason --</option>
+                                        <option value="unclear">เอกสารไม่ชัดเจน</option>
+                                        <option value="expired">เอกสารหมดอายุ</option>
+                                        <option value="additional">เป็นสำเนาเอกสาร ไม่ใช่เอกสารตัวจริง</option>
+                                        <option value="incomplete">รายละเอียดในเอกสารไม่ถูกต้อง</option>
+                                    </select>
+                                </td>
+                                <td>
+                                    <textarea id="remark_bankbook" class="remark-box" rows="1" maxlength="200" placeholder="Max Length: 200 characters" disabled></textarea>
+                                </td>
+                            </tr>
+
+                            <tr class="document-row disabled" data-type="id_card" data-single-subtype="true">
+                                <td>
+                                    <label>
+                                        <input 
+						type="checkbox" 
+						id="doc_id_card" 
+						class="document-type" 
+						name="document" 
+						value="id_card" 
+						onchange="toggleDocumentRow('id_card')">
+                                       รายการเดินบัญชีธนาคาร
+		
+                                    </label>
+                                </td>
+                                <td>
+                                    <div class="subtype-list">
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_id_card" value="1" disabled>
+                                        	รายการเดินบัญชีธนาคาร 
+                                        </label>
+                                    </div>
+                                </td>
+                                <td>
+                                    <select id="reason_id_card" name="reason_id_card" disabled>
+                                        <option value="">-- Select Reason --</option>
+                                        <option value="unclear">เอกสารไม่ชัดเจน</option>
+                                        <option value="expired">เอกสารหมดอายุ</option>
+                                        <option value="additional">ขอเอกสารเพิ่มเติม</option>
+                                        <option value="incomplete">เอกสารไม่ครบถ้วน</option>
+                                    </select>
+                                </td>
+                                <td>
+                                    <textarea id="remark_id_card" class="remark-box" rows="1" maxlength="200" placeholder="Max Length: 200 characters" disabled></textarea>
+                                </td>
+                            </tr>
+
+                            <tr class="document-row disabled" data-type="other">
+                                <td>
+                                    <label>
+                                        <input type="checkbox" id="doc_other" class="document-type" name="document" value="other" onchange="toggleDocumentRow('other')">
+                                        อื่น ๆ
+                                    </label>
+                                </td>
+                                <td>
+                                    <div class="subtype-list">
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="1" disabled>
+                                            หน้าสมุดบัญชีธนาคาร
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="2" disabled>
+                                            ทวิ 50
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="3" disabled>
+                                            ทะเบียนบ้าน
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="4" disabled>
+                                            ใบขับขี่
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="5" disabled>
+                                            พาสปอร์ต
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="6" disabled>
+                                            เอกสารการเปลี่ยนชื่อ-สกุล
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="7" disabled>
+                                            ทะเบียนสมรส/หย่าร้าง
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" class="document-subtype" name="subtype_other" value="8" disabled>
+                                            อื่น ๆ
+                                        </label>
+                                    </div>
+                                </td>
+                                <td>
+
+
+                                </td>
+                                <td>
+                                    <textarea id="remark_other" class="remark-box" rows="1" maxlength="200" placeholder="Max Length: 200 characters" disabled></textarea>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 Actions
+            ========================= -->
+
+            <br>
+
+
+            <div class="button-group">
+
+                <button
+                    id="cancelBtn"
+                    class="btn btn-red"
+                    onclick="resetForm()"
+                >
+                    Cancel
+                </button>
+
+
+                <button
+                    id="requestBtn"
+                    class="btn btn-green"
+                    onclick="confirmRequest()"
+                >
+                    Request
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- =========================
+             ACTIVITY HISTORY
+        ========================= -->
+
+        <div id="history" class="tab-content">
+
+            <div class="section">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Datetime
+                            </th>
+
+                            <th>
+                                Activity
+                            </th>
+
+                            <th>
+                                Agent
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                16/08/2569 18:08
+                            </td>
+
+                            <td>
+                                Status: Submitted #2
+                            </td>
+
+                            <td>
+                                -
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                16/08/2569 11:55
+                            </td>
+
+                            <td>
+                                Status: Request #2 แนบรายละเอียด Document Type, Reason, Note
+                            </td>
+
+                            <td>
+                                Agent001
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                15/08/2569 14:08
+                            </td>
+
+                            <td>
+                                Status: Submitted #1
+                            </td>
+
+                            <td>
+                                -
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                15/08/2569 09:35
+                            </td>
+
+                            <td>
+                                Status: Request #1 แนบรายละเอียด Document Type, Reason, Note
+                            </td>
+
+                            <td>
+                                Agent001
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                14/08/2569 12:04
+                            </td>
+
+                            <td>
+                                Status: New
+                            </td>
+
+                            <td>
+                                -
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
