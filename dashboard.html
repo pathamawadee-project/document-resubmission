@@ -16,10 +16,6 @@
 <body data-page="dashboard">
 
 
-<!-- =========================
-     SIDEBAR
-========================= -->
-
 <div class="sidebar">
 
     <div class="logo">
@@ -53,17 +49,8 @@
 </div>
 
 
-
-<!-- =========================
-     MAIN
-========================= -->
-
 <div class="main">
 
-
-    <!-- =========================
-         PAGE HEADER
-    ========================= -->
 
     <div class="page-header">
 
@@ -73,22 +60,15 @@
 
         <a
             href="guide.html"
-            class="guide-btn">
-
+            class="guide-btn"
+        >
             System Guide
-
         </a>
 
     </div>
 
 
-
-    <!-- =========================
-         SUMMARY CARDS
-    ========================= -->
-
     <div class="cards">
-
 
         <div class="card">
 
@@ -141,15 +121,8 @@
 
         </div>
 
-
     </div>
 
-
-
-
-    <!-- =========================
-         TODAY'S TASK
-    ========================= -->
 
     <div class="table-wrap today-task">
 
@@ -166,6 +139,7 @@
                     class="search-field"
                     onchange="changeSearchField('task')"
                 >
+                    <option value="">Select Field</option>
                     <option value="customerNo">Customer No</option>
                     <option value="customerName">Customer Name</option>
                     <option value="status">Status</option>
@@ -279,6 +253,7 @@
 
                 </tr>
 
+
                 <tr data-status="Requested">
 
                     <td>24/08/2569</td>
@@ -320,35 +295,24 @@
     </div>
 
 
-    <!-- =========================
-         CASE TABLE
-    ========================= -->
-
     <div class="table-wrap">
 
-
         <div class="table-header">
-
 
             <h2>
                 All Cases
             </h2>
 
-
-            <!-- =========================
-                 FILTER
-            ========================= -->
-
             <div class="filter-group">
-
-
-                <!-- SEARCH FIELD -->
 
                 <select
                     id="searchField"
                     class="search-field"
-                    onchange="changeSearchField()"
+                    onchange="changeSearchField('case')"
                 >
+                    <option value="">
+                        Select Field
+                    </option>
 
                     <option value="customerNo">
                         Customer No
@@ -373,59 +337,42 @@
                 </select>
 
 
-                <!-- SEARCH INPUT -->
-
                 <input
                     type="text"
                     id="caseSearch"
                     class="search-input"
                     placeholder="Search Customer No..."
-                    onkeyup="filterCases()"
+                    onkeyup="filterTable('case')"
                 >
 
-
-                <!-- CLEAR -->
 
                 <button
                     type="button"
                     class="clear-btn"
-                    onclick="clearFilters()"
+                    onclick="clearFilters('case')"
                 >
-
                     Clear Filters
-
                 </button>
-
 
             </div>
 
         </div>
 
 
-
-        <!-- =========================
-             TABLE
-        ========================= -->
-
         <table id="caseTable">
-
 
             <thead>
 
                 <tr>
 
-
-                    <!-- REGISTER DATE -->
-
                     <th
                         class="sortable"
-                        onclick="sortTable('registerDate')"
+                        onclick="sortTable('case', 'registerDate')"
                     >
-
                         Register Date
 
                         <span
-                            id="sort-registerDate"
+                            id="case-sort-registerDate"
                             class="sort-icon"
                         >
                             ↕
@@ -433,46 +380,35 @@
 
                     </th>
 
-
-                    <!-- CUSTOMER NO -->
 
                     <th>
                         Customer No
                     </th>
 
 
-                    <!-- CUSTOMER NAME -->
-
                     <th>
                         Customer Name
                     </th>
 
-
-                    <!-- STATUS -->
 
                     <th>
                         Status
                     </th>
 
 
-                    <!-- OWNER -->
-
                     <th>
                         Owner
                     </th>
 
 
-                    <!-- REQUEST COUNT -->
-
                     <th
                         class="sortable"
-                        onclick="sortTable('requestCount')"
+                        onclick="sortTable('case', 'requestCount')"
                     >
-
                         Request Count
 
                         <span
-                            id="sort-requestCount"
+                            id="case-sort-requestCount"
                             class="sort-icon"
                         >
                             ↕
@@ -481,17 +417,14 @@
                     </th>
 
 
-                    <!-- CASE AGING -->
-
                     <th
                         class="sortable"
-                        onclick="sortTable('caseAging')"
+                        onclick="sortTable('case', 'caseAging')"
                     >
-
                         Case Aging
 
                         <span
-                            id="sort-caseAging"
+                            id="case-sort-caseAging"
                             class="sort-icon"
                         >
                             ↕
@@ -499,38 +432,28 @@
 
                     </th>
 
-
-                    <!-- LAST UPDATE -->
 
                     <th
                         class="sortable"
-                        onclick="sortTable('lastUpdate')"
+                        onclick="sortTable('case', 'lastUpdate')"
                     >
-
                         Last Update
 
                         <span
-                            id="sort-lastUpdate"
+                            id="case-sort-lastUpdate"
                             class="sort-icon"
                         >
                             ↕
                         </span>
 
                     </th>
-
 
                 </tr>
 
             </thead>
 
 
-
             <tbody>
-
-
-                <!-- =========================
-                     CASE 1
-                ========================= -->
 
                 <tr data-status="Submitted">
 
@@ -539,13 +462,9 @@
                     </td>
 
                     <td>
-
                         <a href="case-submitted.html">
-
                             30000000001
-
                         </a>
-
                     </td>
 
                     <td>
@@ -553,11 +472,9 @@
                     </td>
 
                     <td>
-
                         <span class="badge sub">
                             Submitted
                         </span>
-
                     </td>
 
                     <td>
@@ -579,11 +496,6 @@
                 </tr>
 
 
-
-                <!-- =========================
-                     CASE 2
-                ========================= -->
-
                 <tr data-status="Requested">
 
                     <td>
@@ -591,13 +503,9 @@
                     </td>
 
                     <td>
-
                         <a href="case-requested.html">
-
                             30000000002
-
                         </a>
-
                     </td>
 
                     <td>
@@ -605,11 +513,9 @@
                     </td>
 
                     <td>
-
                         <span class="badge req">
                             Requested
                         </span>
-
                     </td>
 
                     <td>
@@ -631,11 +537,6 @@
                 </tr>
 
 
-
-                <!-- =========================
-                     CASE 3
-                ========================= -->
-
                 <tr data-status="New">
 
                     <td>
@@ -643,13 +544,9 @@
                     </td>
 
                     <td>
-
                         <a href="case-detail.html">
-
                             30000000003
-
                         </a>
-
                     </td>
 
                     <td>
@@ -657,11 +554,9 @@
                     </td>
 
                     <td>
-
                         <span class="badge new">
                             New
                         </span>
-
                     </td>
 
                     <td>
@@ -683,11 +578,6 @@
                 </tr>
 
 
-
-                <!-- =========================
-                     CASE 4
-                ========================= -->
-
                 <tr data-status="Done">
 
                     <td>
@@ -695,13 +585,9 @@
                     </td>
 
                     <td>
-
                         <a href="case-done.html">
-
                             20000000000
-
                         </a>
-
                     </td>
 
                     <td>
@@ -709,11 +595,9 @@
                     </td>
 
                     <td>
-
                         <span class="badge done">
                             Done
                         </span>
-
                     </td>
 
                     <td>
@@ -734,22 +618,15 @@
 
                 </tr>
 
-
             </tbody>
 
         </table>
-
 
     </div>
 
 
 </div>
 
-
-
-<!-- =========================
-     JAVASCRIPT
-========================= -->
 
 <script src="js/app.js"></script>
 
