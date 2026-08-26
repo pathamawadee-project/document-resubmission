@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Document Submission</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body data-page="new">
+
+
+<!-- =========================
+     SIDEBAR
+========================= -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        AIRA & AIFUL
+    </div>
+
+
+    <div class="menu">
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a class="active">
+            New
+        </a>
+
+        <a href="requested.html">
+            Requested
+        </a>
+
+        <a href="submitted.html">
+            Submitted
+        </a>
+
+        <a href="done.html">
+            Done
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<div class="main">
+
+
+    <!-- =========================
+         PAGE TITLE
+    ========================= -->
+
+    <div class="page-title">
+
+        <h2>
+            New Cases
+        </h2>
+
+    </div>
+
+
+
+    <!-- =========================
+         TABLE HEADER
+    ========================= -->
+
+    <div class="table-header">
+
+
+        <h3>
+            Case List
+        </h3>
+
+
+        <div class="filter-group">
+
+
+            <!-- =========================
+                 SEARCH FIELD
+            ========================= -->
+
+            <select
+                id="searchField"
+                class="search-field"
+                onchange="updateSearchPlaceholder()"
+            >
+
+                <option value="">
+                    Select Field
+                </option>
+
+                <option value="customerNo">
+                    Customer No
+                </option>
+
+                <option value="customerName">
+                    Customer Name
+                </option>
+
+                <option value="status">
+                    Status
+                </option>
+
+                <option value="registerDate">
+                    Register Date
+                </option>
+
+            </select>
+
+
+            <!-- =========================
+                 SEARCH INPUT
+            ========================= -->
+
+            <input
+                type="text"
+                id="caseSearch"
+                class="search-input"
+                placeholder="Select field first..."
+                onkeyup="filterCases()"
+                disabled
+            >
+
+
+            <!-- =========================
+                 CLEAR FILTER
+            ========================= -->
+
+            <button
+                type="button"
+                class="clear-btn"
+                onclick="clearFilters()"
+            >
+                Clear Filter
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         TABLE
+    ========================= -->
+
+    <div class="table-wrap">
+
+
+        <table id="caseTable">
+
+
+            <thead>
+
+                <tr>
+
+
+                    <!-- REGISTER DATE -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('registerDate')"
+                    >
+
+                        Register Date
+
+                        <span
+                            id="sort-registerDate"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <!-- CUSTOMER NO -->
+
+                    <th>
+                        Customer No
+                    </th>
+
+
+                    <!-- CUSTOMER NAME -->
+
+                    <th>
+                        Customer Name
+                    </th>
+
+
+                    <!-- STATUS -->
+
+                    <th>
+                        Status
+                    </th>
+
+
+                    <!-- REQUEST COUNT -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('requestCount')"
+                    >
+
+                        Request Count
+
+                        <span
+                            id="sort-requestCount"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <!-- CASE AGING -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('caseAging')"
+                    >
+
+                        Case Aging
+
+                        <span
+                            id="sort-caseAging"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <!-- LAST UPDATE -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('lastUpdate')"
+                    >
+
+                        Create Date
+
+                        <span
+                            id="sort-lastUpdate"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <th>
+                    </th>
+
+
+                </tr>
+
+            </thead>
+
+
+
+            <tbody>
+
+
+                <!-- =========================
+                     CASE 1
+                ========================= -->
+
+                <tr
+                    data-customer-no="30000000001"
+                    data-customer-name="น.ส.ปริณ แสงทอง"
+                    data-status="New"
+                    data-register-date="10/08/2569"
+                    data-request-count="0"
+                    data-case-aging="0"
+                    data-last-update="15/08/2569 11:20"
+                >
+
+
+                    <td>
+                        10/08/2569
+                    </td>
+
+
+                    <td>
+
+                        <a href="case-detail.html">
+                            30000000001
+                        </a>
+
+                    </td>
+
+
+                    <td>
+                        น.ส.ปริณ แสงทอง
+                    </td>
+
+
+                    <td>
+
+                        <span class="badge new">
+                            New
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        0
+                    </td>
+
+
+                    <td>
+                        0
+                    </td>
+
+
+                    <td>
+                        15/08/2569 11:20
+                    </td>
+
+
+                    <td>
+                    </td>
+
+
+                </tr>
+
+
+
+                <!-- =========================
+                     CASE 2
+                ========================= -->
+
+                <tr
+                    data-customer-no="30000000002"
+                    data-customer-name="น.ส.วาวี รุ่งเรือง"
+                    data-status="New"
+                    data-register-date="11/08/2569"
+                    data-request-count="0"
+                    data-case-aging="0"
+                    data-last-update="15/08/2569 10:15"
+                >
+
+
+                    <td>
+                        11/08/2569
+                    </td>
+
+
+                    <td>
+
+                        <a href="case-detail.html">
+                            30000000002
+                        </a>
+
+                    </td>
+
+
+                    <td>
+                        น.ส.วาวี รุ่งเรือง
+                    </td>
+
+
+                    <td>
+
+                        <span class="badge new">
+                            New
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        0
+                    </td>
+
+
+                    <td>
+                        0
+                    </td>
+
+
+                    <td>
+                        15/08/2569 10:15
+                    </td>
+
+
+                    <td>
+                    </td>
+
+
+                </tr>
+
+
+            </tbody>
+
+
+        </table>
+
+
+        <!-- =========================
+             NO RESULT
+        ========================= -->
+
+        <div
+            id="noResult"
+            class="no-result"
+        >
+            No cases found.
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script src="js/app.js"></script>
+
+
+</body>
+
+</html>

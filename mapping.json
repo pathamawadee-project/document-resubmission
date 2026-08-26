@@ -1,0 +1,52 @@
+{
+  "dashboard.html": {
+    "data_page": "dashboard",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "new.html": {
+    "data_page": "new",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "requested.html": {
+    "data_page": "requested",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "submitted.html": {
+    "data_page": "submitted",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "done.html": {
+    "data_page": "done",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "case-detail.html": {
+    "data_page": "case-detail",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "case-requested.html": {
+    "data_page": "case-requested",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "case-submitted.html": {
+    "data_page": "case-submitted",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "case-done.html": {
+    "data_page": "case-done",
+    "css": "css/style.css",
+    "js": "js/app.js"
+  },
+  "index.html": {
+    "css": null,
+    "js": null,
+    "note": "redirect page unchanged"
+  }
+}

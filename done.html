@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Document Submission</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body data-page="done">
+
+
+<!-- =========================
+     SIDEBAR
+========================= -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        AIRA & AIFUL
+    </div>
+
+    <div class="menu">
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="new.html">
+            New
+        </a>
+
+        <a href="requested.html">
+            Requested
+        </a>
+
+        <a href="submitted.html">
+            Submitted
+        </a>
+
+        <a class="active">
+            Done
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<div class="main">
+
+
+    <div class="table-wrap">
+
+
+        <!-- =========================
+             TABLE HEADER
+        ========================= -->
+
+        <div class="table-header">
+
+            <h2>
+                Done Cases
+            </h2>
+
+
+            <!-- =========================
+                 FILTER
+            ========================= -->
+
+            <div class="filter-group">
+
+
+                <!-- FIELD DROPDOWN -->
+
+                <select
+                    id="filterField"
+                    class="filter-field"
+                    onchange="handleFilterFieldChange()"
+                >
+
+                    <option value="">
+                        Select Field
+                    </option>
+
+                    <option value="customerNo">
+                        Customer No
+                    </option>
+
+                    <option value="customerName">
+                        Customer Name
+                    </option>
+
+                    <option value="status">
+                        Status
+                    </option>
+
+                    <option value="registerDate">
+                        Register Date
+                    </option>
+
+                </select>
+
+
+                <!-- SEARCH -->
+
+                <input
+                    type="text"
+                    id="caseSearch"
+                    class="search-input"
+                    placeholder="Select field first..."
+                    onkeyup="filterCases()"
+                    disabled
+                >
+
+
+                <!-- CLEAR -->
+
+                <button
+                    type="button"
+                    class="clear-btn"
+                    onclick="clearFilters()"
+                >
+                    Clear Filter
+                </button>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =========================
+             TABLE
+        ========================= -->
+
+        <table id="caseTable">
+
+
+            <thead>
+
+                <tr>
+
+
+                    <!-- REGISTER DATE -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('registerDate')"
+                    >
+
+                        Register Date
+
+                        <span
+                            id="sort-registerDate"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <!-- CUSTOMER NO -->
+
+                    <th>
+                        Customer No
+                    </th>
+
+
+                    <!-- CUSTOMER NAME -->
+
+                    <th>
+                        Customer Name
+                    </th>
+
+
+                    <!-- STATUS -->
+
+                    <th>
+                        Status
+                    </th>
+
+
+                    <!-- REQUEST COUNT -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('requestCount')"
+                    >
+
+                        Request Count
+
+                        <span
+                            id="sort-requestCount"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <!-- SUBMISSION COUNT -->
+
+                    <th>
+                        Submission Count
+                    </th>
+
+
+                    <!-- CASE AGING -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('aging')"
+                    >
+
+                        Case Aging
+
+                        <span
+                            id="sort-aging"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <!-- COMPLETED DATE -->
+
+                    <th
+                        class="sortable"
+                        onclick="sortTable('completedDate')"
+                    >
+
+                        Completed Date
+
+                        <span
+                            id="sort-completedDate"
+                            class="sort-icon"
+                        >
+                            ↕
+                        </span>
+
+                    </th>
+
+
+                    <th></th>
+
+                </tr>
+
+            </thead>
+
+
+
+            <tbody>
+
+
+                <!-- =========================
+                     CASE 1
+                ========================= -->
+
+                <tr>
+
+                    <td class="registerDate">
+                        10/08/2569
+                    </td>
+
+                    <td>
+
+                        <a href="case-done.html">
+                            30000000001
+                        </a>
+
+                    </td>
+
+                    <td class="customerName">
+                        น.ส.ปริณ แสงทอง
+                    </td>
+
+                    <td class="status">
+
+                        <span class="badge done">
+                            Done
+                        </span>
+
+                    </td>
+
+                    <td class="requestCount">
+                        2
+                    </td>
+
+                    <td>
+                        2
+                    </td>
+
+                    <td class="aging">
+                        4
+                    </td>
+
+                    <td class="completedDate">
+                        15/08/2566 11:20
+                    </td>
+
+                    <td></td>
+
+                </tr>
+
+
+
+                <!-- =========================
+                     CASE 2
+                ========================= -->
+
+                <tr>
+
+                    <td class="registerDate">
+                        11/08/2569
+                    </td>
+
+                    <td>
+
+                        <a href="case-done.html">
+                            30000000002
+                        </a>
+
+                    </td>
+
+                    <td class="customerName">
+                        น.ส.วราภรณ์ นานี
+                    </td>
+
+                    <td class="status">
+
+                        <span class="badge done">
+                            Done
+                        </span>
+
+                    </td>
+
+                    <td class="requestCount">
+                        1
+                    </td>
+
+                    <td>
+                        1
+                    </td>
+
+                    <td class="aging">
+                        2
+                    </td>
+
+                    <td class="completedDate">
+                        15/08/2566 10:15
+                    </td>
+
+                    <td></td>
+
+                </tr>
+
+
+            </tbody>
+
+        </table>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script src="js/app.js"></script>
+
+
+</body>
+
+</html>
